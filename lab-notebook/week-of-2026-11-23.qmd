@@ -1,0 +1,59 @@
+---
+title: "Loxodes DSGA Analysis Notes"
+format: html
+---
+
+These notes cover how to download the DSGA summary tables and use the germline coordinates to check whether segments are scrambled.
+
+## Download the summary tables
+
+Run these commands in Terminal on your local computer. Set `hpc_login` to your cluster login in `username@hostname` form and `loxodes_dir` to the full cluster path to `Loxodes_Katz`.
+
+```bash
+hpc_login='USERNAME@HOSTNAME'
+loxodes_dir='/PATH/TO/Loxodes_Katz'
+```
+
+To download the table for sample 070, run the command below. Change the sample folder name for a different sample.
+
+```bash
+scp "${hpc_login}:${loxodes_dir}/Loxodes_070S_plate7GM_xyrus_DSGA/*.DSGA_MultiFilt.Summary.tsv" ~/Downloads/
+```
+
+To download all matching summary tables at once, run this command instead.
+
+```bash
+scp "${hpc_login}:${loxodes_dir}/*_DSGA/*.DSGA_MultiFilt.Summary.tsv" ~/Downloads/
+```
+
+The tables will appear in your local Downloads folder. Upload them to `Projects → Loxodes_Germ_Soma → DSGA_Tables` in the shared lab folder.
+
+## Check whether segments are scrambled
+
+The examples below use the `Loxodes_067S_plate7GM_xyrus.DSGA_MultiFilt.Summary` spreadsheet. Compare rows with the same `Soma` and `Germ` IDs in `MDS_Number` order. The MDS numbers give the order in the soma.
+
+1. **Check germline direction.** For each segment, subtract `Germ_Start` (column F) from `Germ_End` (column G). A negative result means the segment runs toward lower coordinates, and a positive result means it runs toward higher coordinates.
+2. **Check germline order.** If the segments run in the same direction, subtract the previous segment's `Germ_Start` from the next segment's `Germ_Start`. In somatic order, the starts should move in the same direction as the segments.
+3. **Compare with the reported classification.** Column H (`GSA_Type`) shows the DSGA classification.
+
+### Non-scrambled example
+
+`Soma_1447`, rows 4–5
+
+| Segment | Direction calculation | Result |
+|---|---|---|
+| MDS-1 | `=G4-F4` | 8761 − 9101 = −340 |
+| MDS-2 | `=G5-F5` | 7976 − 8738 = −762 |
+
+Both segments run toward lower germline coordinates. To check the order, calculate `=F5-F4`. The result is 8738 − 9101 = −363, so the start of MDS-2 is farther along in the same direction. MDS-1 ends at 8761, and MDS-2 starts at 8738. Reading from higher to lower coordinates gives MDS-1 followed by MDS-2, matching the somatic order and the `Non-Scrambled-Single-Locus` label.
+
+### Scrambled example
+
+`Soma_6065`, rows 36–37
+
+| Segment | Direction calculation | Result |
+|---|---|---|
+| MDS-1 | `=G36-F36` | 3337 − 3400 = −63 |
+| MDS-2 | `=G37-F37` | 4089 − 3298 = +791 |
+
+MDS-1 runs toward lower coordinates, and MDS-2 runs toward higher coordinates. The opposite signs show that one segment is flipped relative to the other, matching the `Scrambled-Single-Locus` label.
