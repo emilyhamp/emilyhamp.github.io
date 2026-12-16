@@ -1,0 +1,115 @@
+---
+title: "Tintinnopsis WGA Assembly Notes"
+format: html
+date: 2026-12-14
+---
+
+I trimmed paired-end whole-genome amplification (WGA) reads from *Tintinnopsis cylindrica* and pooled the cleaned DNA reads for one MEGAHIT assembly on Bora. The assembly is stored in `tin_wga_pool/final.contigs.fa`. This is the DNA input for a later DSGA comparison with assembled transcriptomes.
+
+## Project layout
+
+The project directory on Bora is `~/scr10/Germ_Soma/Tintinnopsis_KatzLab`.
+
+| Path | Contents |
+|---|---|
+| `Tintinnopsis_cylindrica_WGA/` | Raw paired-end WGA FASTQs |
+| `trimmed_wga/` | Trimmed R1 and R2 FASTQs |
+| `tin_wga_pool/` | MEGAHIT output, including the final contigs and run log |
+
+The script blocks below are plain Bash so they display in the rendered notebook and can be copied into Slurm scripts on Bora.
+
+## 1. Trim the paired reads with BBDuk
+
+BBDuk clipped sequencing adapters that could appear at the ends of reads. It also trimmed low-quality bases from both ends and applied a minimum read length after trimming. In this run, the quality threshold was Q18 and the minimum length was 140 bases.
+
+The script below is the LKH865 example from my notes. For another library, change the sample ID in both input paths and both output paths.
+
+### `read_trim_tin.sh`
+
+```bash
+#!/bin/bash
+#SBATCH --job-name=trim_wgareads
+#SBATCH --nodes=1
+#SBATCH --ntasks=1
+#SBATCH --time=01:00:00
+#SBATCH --mem=20G
+
+cd "$HOME/scr10/Germ_Soma/Tintinnopsis_KatzLab" || exit 1
+mkdir -p trimmed_wga
+
+"$HOME/.conda/envs/sra_prep/bin/bbdukOld.sh" -Xmx20g \
+    ref=../common_adapters.fasta \
+    mink=11 \
+    k=21 \
+    ktrim=r \
+    hdist=1 \
+    qtrim=rl \
+    trimq=18 \
+    minlen=140 \
+    in1=Tintinnopsis_cylindrica_WGA/LKH865_R1.fastq.gz \
+    in2=Tintinnopsis_cylindrica_WGA/LKH865_R2.fastq.gz \
+    out1=trimmed_wga/LKH865_R1.trimmed.fastq.gz \
+    out2=trimmed_wga/LKH865_R2.trimmed.fastq.gz
+```
+
+I submitted the trimming script from the project directory with `sbatch read_trim_tin.sh`. 
+
+## 2. Co-assemble the trimmed reads with MEGAHIT
+
+I supplied the trimmed R1 files to `-1` and the matching trimmed R2 files to `-2`. Each list is comma-separated, with sample IDs in the same order. MEGAHIT uses shared stretches of DNA in the reads to reconstruct longer contiguous sequences, called **contigs**. Using reads from several libraries in a single run makes this a **co-assembly**.
+
+```bash
+module load miniforge3/24.9.2-0
+conda activate assemblers
+```
+
+### `megahit_tin.sh`
+
+```bash
+#!/bin/bash
+#SBATCH --job-name=tin_megahit
+#SBATCH --nodes=1
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=20
+#SBATCH --time=24:00:00
+#SBATCH --mem=72G
+
+cd "$HOME/scr10/Germ_Soma/Tintinnopsis_KatzLab" || exit 1
+
+megahit \
+    -m 64000000000 \
+    -t 20 \
+    -1 trimmed_wga/LKH719_R1.trimmed.fastq.gz,trimmed_wga/LKH730_R1.trimmed.fastq.gz,trimmed_wga/LKH822_R1.trimmed.fastq.gz,trimmed_wga/LKH856_R1.trimmed.fastq.gz,trimmed_wga/LKH858_R1.trimmed.fastq.gz,trimmed_wga/LKH860_R1.trimmed.fastq.gz,trimmed_wga/LKH865_R1.trimmed.fastq.gz \
+    -2 trimmed_wga/LKH719_R2.trimmed.fastq.gz,trimmed_wga/LKH730_R2.trimmed.fastq.gz,trimmed_wga/LKH822_R2.trimmed.fastq.gz,trimmed_wga/LKH856_R2.trimmed.fastq.gz,trimmed_wga/LKH858_R2.trimmed.fastq.gz,trimmed_wga/LKH860_R2.trimmed.fastq.gz,trimmed_wga/LKH865_R2.trimmed.fastq.gz \
+    -o tin_wga_pool
+```
+
+I submitted this job from the project directory with `sbatch megahit_tin.sh`.
+
+## 3. Check the completed assembly
+
+The MEGAHIT run finished on December 15, 2026.
+
+From the project directory, I checked the FASTA and the final lines of the MEGAHIT log:
+
+```bash
+ls -lh tin_wga_pool/final.contigs.fa
+tail -n 10 tin_wga_pool/log
+```
+
+The log ended with `ALL DONE` and reported these final assembly statistics:
+
+| Metric | Final value |
+|---|---:|
+| Contigs | 254,837 |
+| Total assembled sequence | 271,645,952 bp |
+| Shortest contig | 200 bp |
+| Longest contig | 542,055 bp |
+| Mean contig length | 1,065 bp |
+| N50 | 2,643 bp |
+
+The final FASTA holds all 254,837 contigs. Each entry starts with a header marked by `>`, followed by the assembled DNA sequence. An N50 of 2,643 bp means that at least half of the assembled bases are in contigs 2,643 bp long or longer.
+
+## Later comparison with transcriptomes
+
+Once the *Tintinnopsis* transcriptomes are assembled, I can compare each transcriptome FASTA separately against the same pooled DNA assembly in DSGA.
