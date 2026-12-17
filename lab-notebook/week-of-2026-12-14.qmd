@@ -34,10 +34,10 @@ The script below is the LKH865 example from my notes. For another library, chang
 #SBATCH --time=01:00:00
 #SBATCH --mem=20G
 
-cd "$HOME/scr10/Germ_Soma/Tintinnopsis_KatzLab" || exit 1
+cd /sciclone/home/emhamp/scr10/Germ_Soma/Tintinnopsis_KatzLab
 mkdir -p trimmed_wga
 
-"$HOME/.conda/envs/sra_prep/bin/bbdukOld.sh" -Xmx20g \
+/sciclone/home/emhamp/.conda/envs/sra_prep/bin/bbdukOld.sh -Xmx20g \
     ref=../common_adapters.fasta \
     mink=11 \
     k=21 \
@@ -74,7 +74,7 @@ conda activate assemblers
 #SBATCH --time=24:00:00
 #SBATCH --mem=72G
 
-cd "$HOME/scr10/Germ_Soma/Tintinnopsis_KatzLab" || exit 1
+cd /sciclone/home/emhamp/scr10/Germ_Soma/Tintinnopsis_KatzLab
 
 megahit \
     -m 64000000000 \
