@@ -1,0 +1,83 @@
+---
+title: "A New Environmentally Resistant Cell Type from Dictyostelium"
+author: "Serafimidis et al."
+year: 2007
+projects: my-project
+keywords: "Dictyostelium, aspidocytes, stress resistance, gene expression"
+---
+
+[Full article](https://www.microbiologyresearch.org/content/journal/micro/10.1099/mic.0.2006/000562-0)
+
+## Research Objective
+
+-   Identify and characterize a previously unknown stress-resistant cell type in *Dictyostelium discoideum*, termed an aspidocyte.
+
+-   Determine which environmental stressors induce aspidocyte formation.
+
+-   Investigate the physiological and molecular mechanisms underlying increased environmental resistance.
+
+-   Determine whether the transformation is reversible following removal of environmental stress.
+
+## Methods
+
+-   Exposed wild-type and mutant *D. discoideum* cells to various toxins, including heavy metals and antibiotics.
+
+-   Used detergent lysis to evaluate cellular resistance.
+
+-   Used microscopy to examine cellular morphology and structural differences.
+
+-   Measure the timing of aspidocyte formation and reversion to normal amoebae following toxin removal.
+
+-   Used inhibitors of protein synthesis and energy metabolism to investigate the mechanisms underlying stress resistance.
+
+-   Used microarray analysis to identify differential gene expression between aspidocytes and control cells.
+
+-   Used qRT-PCR to validate selected gene expression results.
+
+## Major Findings
+
+-   Environmental toxins induced the formation of a previously unidentified resistant cell type called an aspidocyte.
+
+-   Aspidocytes exhibited rounded or irregular morphology and reduced motility while remaining viable.
+
+-   Aspidocyte formation occurred within a few hours and required new protein synthesis.
+
+-   Cells reverted to their original amoeboid form within approximately one hour of toxin synthesis.
+
+-   Resistance depended on continued energy metabolism rather than the formation of a protective cell wall.
+
+-   Microarray analysis revealed distinct gene expression patterns, including upregulation of genes potentially involved in lipid metabolism.
+
+-   Both wild-type cells and mutants lacking functional AMP deaminase could form aspidocytes, although the mutants formed them more readily. However, the mutation was not necessary for this stress response.
+
+## Strengths
+
+-   Examined multiple environmental stressors rather than a single toxin.
+
+-   Combined phenotypic, physiological, and gene expression analyses.
+
+-   Compared wild-type and mutant cells to investigate potential genetic contributions to stress responses.
+
+-   Examined the reversibility of stress-induced phenotypic changes.
+
+-   Used experimental manipulations to investigate the mechanisms underlying resistance.
+
+## Limitations
+
+-   Gene expression analyses were performed using the AMP deaminase mutant, potentially limiting their generalizability to wild-type cells.
+
+-   Some treated samples contained both aspidocytes and untransformed cells, complicating interpretation of gene expression differences.
+
+-   Did not establish the precise molecular mechanisms responsible for increased resistance.
+
+-   Did not investigate whether prolonged environmental exposure resulted in heritable genomic changes.
+
+## Relevance to My Research
+
+-   Demonstrates how a microbial eukaryote can rapidly develop increased environmental resistance accompanied by morphological and physiological changes.
+
+-   Demonstrates how differential gene expression analysis can help identify potential molecular mechanisms underlying environmental stress responses.
+
+-   Highlights the importance of investigating whether increased environmental tolerance persists following removal of stress.
+
+-   Supports distinguishing reversible physiological acclimation from heritable genetic adaptation.

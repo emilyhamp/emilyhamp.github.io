@@ -1,0 +1,67 @@
+---
+title: "Hyperosmotic Stress Memory in Arabidopsis is Mediated by Distinct Epigenetically labile Sites in the Genome and is Restricted in the Male Germline by DNA Glycosylase Activity"
+author: "Wibowo et al."
+year: 2016
+projects: my-project
+keywords: "Arabidopsis, salinity, DNA methylation, stress memory, epigenetics"
+---
+
+[Full article](https://elifesciences.org/articles/13546)
+
+## Research Objective
+
+-   Determine whether exposure to environmental stress produces heritable epigenetic changes.
+
+-   Investigate whether offspring inherit increased salinity tolerance from their parents.
+
+-   Characterize the relationship between DNA methylation and environmental stress memory.
+
+## Methods
+
+-   Cultivated plants under control conditions, 25 mM NaCl, or 75 mM NaCl for five consecutive generations.
+
+-   Cultivated descendants without stress for two additional generations.
+
+-   Measured germination and survival under saline conditions.
+
+-   Used bisulfite sequencing to examine DNA methylation.
+
+-   Investigated DNA methylation mutants and maternal versus paternal inheritance.
+
+## Major Findings
+
+-   Repeated parental salt exposure improved salt tolerance in immediate offspring.
+
+-   Salt exposure altered DNA methylation patterns at specific genomic regions.
+
+-   Stress memory was transmitted predominantly through the maternal lineage.
+
+-   DNA glycosylase activity contributed to the resetting of epigenetic modifications in the male germline.
+
+-   The inherited stress response was largely lost following generations without stress.
+
+## Strengths
+
+-   Directly measures epigenetic modifications.
+
+-   Uses multiple generations to investigate inheritance.
+
+-   Removes the stressor to examine the persistence of acquired tolerance.
+
+-   Uses mutant plans to investigate underlying mechanisms.
+
+## Limitations
+
+-   Stress memory was largely temporary rather than permanently inherited.
+
+-   Findings do not necessarily generalize to organisms with different epigenetic regulatory mechanisms.
+
+-   DNA methylation changes do not establish changes in the underlying nucleotide sequence.
+
+## Relevance to My Research
+
+-   Provides evidence that environmental tolerance can be inherited through nongenetic mechanisms.
+
+-   Highlights epigenetic regulation as a potential explanation for phenotypic and transcriptional changes that occur without detectable mutations.
+
+-   Emphasizes the distinction between temporary stress memory and permanent evolutionary adaptation.

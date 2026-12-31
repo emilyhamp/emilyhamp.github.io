@@ -1,0 +1,77 @@
+---
+title: "Thermal Response of Freshwater Ciliates: Can They Survive at Elevated Lake Temperatures?"
+author: "Weisse"
+year: 2024
+projects: my-project
+keywords: "ciliates, temperature, thermal tolerance, meta-analysis"
+---
+
+[Full article](https://onlinelibrary.wiley.com/doi/full/10.1111/fwb.14302)
+
+## Research Objective
+
+-   Investigate the ability of freshwater ciliates to tolerate increasing environmental temperatures.
+
+-   Determine the optimal temperatures and upper and lower thermal tolerance limits of freshwater ciliates.
+
+-   Examine how feeding strategies, planktonic lifestyles, and cyst formation influence thermal tolerance.
+
+-   Evaluate the potential for physiological acclimation and evolutionary adaptation in response to rapidly warming environments.
+
+## Methods
+
+-   Conducted a meta-analysis of previously published field studies and experimental research.
+
+-   Compiled thermal tolerance data for 206 freshwater ciliate species from 68 publications, including extensive literature compilations.
+
+-   Examined four major parameters: minimum critical temperature (CT~min~), maximum critical temperature (CT~max~), optimal temperature for growth (T~opt~), and thermal safety margin (difference between the maximum and optimal temperatures).
+
+-   Constructed thermal performance curves using previously published experimental data.
+
+-   Used statistical analyses, including linear models and ANOVA, to investigate factors associated with thermal tolerance.
+
+## Major Findings
+
+-   Freshwater ciliates exhibited an average thermal safety margin of approximately 5ºC, based on 23 species with sufficient experimental data.
+
+-   Approximately 71% of the investigated species had recorded upper thermal tolerance limits at or below 30ºC.
+
+-   Growth rates declined sharply when temperatures exceeded optimal growth temperatures.
+
+-   Bacteria-feeding ciliates exhibited broader temperature tolerance ranges than algae-feeding ciliates.
+
+-   Ciliates capable of forming cysts generally exhibited upper thermal tolerance and broader thermal niches.
+
+-   Phenotypic plasticity and existing genetic variation may facilitate responses to environmental change, although some species may be unable to adapt sufficiently rapidly.
+
+## Strengths
+
+-   Examined a large and taxonomically diverse group of freshwater ciliates.
+
+-   Combined field observations and experimental evidence.
+
+-   Considered multiple biological and ecological factors influencing environmental tolerance.
+
+-   Integrated ecological and evolutionary perspectives on environmental stress responses.
+
+-   Identified limitations in the existing literature and opportunities for future research.
+
+## Limitations
+
+-   Relied on previously published data rather than conducting a new controlled adaptation experiment.
+
+-   Reliable estimates of optimal temperature and precise tolerance limits were unavailable for many species.
+
+-   Field occurrence data may underestimate the actual physiological tolerance limits of individual species.
+
+-   Relatively few ciliate species have been investigated through experimental evolution studies.
+
+-   Did not directly examine genomic or transcriptomic mechanisms underlying thermal tolerance.
+
+## Relevance to My Research
+
+-   Provides background on environmental stress responses and adaptive capacity in freshwater ciliates.
+
+-   Highlights phenotypic plasticity and genetic variation as potential contributors to increased environmental tolerance.
+
+-   Identifies a need for additional experimental studies investigating acclimation and evolutionary adaptation across diverse ciliate species.

@@ -1,0 +1,63 @@
+---
+title: "STATc is a Key Regulator of the Transcriptional Response to Hyperosmotic Shock"
+author: "Na et al."
+year: 2007
+projects: my-project
+keywords: "Dictyostelium, STATc, osmotic stress, gene expression"
+---
+
+[Full article](https://pmc.ncbi.nlm.nih.gov/articles/PMC1888708/)
+
+## Research Objective
+
+-   Characterize rapid transcriptional responses to osmotic stress.
+
+-   Identify biological processes involved in cellular responses to elevated osmolarity.
+
+-   Determine the contribution of STATc, a transcriptional regulator, to these responses.
+
+## Methods
+
+-   Exposed cells to 200 mM sorbitol to induce hyperosmotic stress.
+
+-   Collected samples during a two-hour experimental period.
+
+-   Used DNA microarrays to measure gene expression.
+
+-   Compared wild-type cells with STATc knockout mutants and a genetic control.
+
+-   Performed functional annotation and Gene Ontology analysis.
+
+## Major Findings
+
+-   Identified 809 genes with altered expression during osmotic stress.
+
+-   Transcriptional responses peaked \~45-60 minutes after exposure.
+
+-   Metabolism-related processes were generally downregulated, while cellular defense pathways were activated.
+
+-   Approximately 20% of differentially regulated genes depended on STATc.
+
+-   Results indicated that multiple signaling pathways contribute to osmotic stress responses.
+
+## Strengths
+
+-   Examines transcriptional responses at multiple time points.
+
+-   Demonstrates the rapidity of molecular responses to environmental stress.
+
+-   Uses knockout experiments to test the contribution of a specific regulator.
+
+-   Distinguishes STATc-dependent from STATc-independent responses.
+
+## Limitations
+
+-   Investigates acute acclimation rather than long-term evolutionary adaptation.
+
+-   Does not characterize naturally occurring genomic changes or inheritance of acquired tolerance.
+
+## Relevance to My Research
+
+-   Demonstrates that microbial eukaryotes can rapidly alter transcription in response to osmotic stress.
+
+-   Highlights the potential importance of signaling pathways and transcriptional regulation in salt tolerance.

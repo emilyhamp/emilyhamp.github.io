@@ -1,0 +1,65 @@
+---
+title: "Environmentally Induced Plasticity of Programmed DNA Elimination Boosts Somatic Variability in Paramecium tetraurelia"
+author: "Vitali et al."
+year: 2019
+projects: my-project
+keywords: "Paramecium, temperature, programmed DNA elimination, macronuclear genome"
+---
+
+[Full article](https://pmc.ncbi.nlm.nih.gov/articles/PMC6771405/)
+
+## Research Objective
+
+-   Investigate whether environmental conditions influence macronuclear genome development.
+
+-   Determine whether temperature affects programmed DNA elimination.
+
+-   Examine the relationship between somatic genomic variation and gene expression.
+
+## Methods
+
+-   Generated genetically identical *Paramecium* lines.
+
+-   Induced autogamy (self-fertilization) under three temperature conditions.
+
+-   Treatment = low temperature (18ºC), control (25ºC), and high temperature (32ºC).
+
+-   Isolated and sequenced newly developed macronuclear genes.
+
+-   Calculated IES retention scores to quantify incomplete DNA elimination.
+
+-   Analyzed RNA-seq data to investigate associations between IES retention and gene expression.
+
+## Major Findings
+
+-   Nonoptimal temperatures increased incomplete IES elimination.
+
+-   Detected up to approximately 800 retained IES loci under temperature stress, compared with approximately 400 under standard conditions.
+
+-   IES retention generated somatic genomic differences between genetically identical lineages.
+
+-   Genes containing retained IESs tended to exhibit reduced expression compared with their IES-free duplicated counterparts.
+
+-   Results suggest that environmental conditions can influence somatic genome composition during development.
+
+## Strengths
+
+-   Directly measures environmentally induced macronuclear genomic variation.
+
+-   Uses genetically identical starting populations.
+
+-   Examines both genomic architecture and its potential transcriptional consequences.
+
+-   Investigates a genome rearrangement process specific to ciliates.
+
+## Limitations
+
+-   Does not establish whether IES retention increases environmental tolerance or fitness.
+
+-   Long-term inheritance of temperature-induced genomic differences was not definitively demonstrated.
+
+## Relevance to My Research
+
+-   Provides direct evidence that environmental stress can influence macronuclear genome architecture in ciliates.
+
+-   Connects variation in genome rearrangement to potential differences in gene expression.

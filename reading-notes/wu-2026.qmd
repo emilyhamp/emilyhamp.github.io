@@ -1,0 +1,83 @@
+---
+title: "Rapid Adaptation and Extinction in Synchronized Outdoor Evolution Experiments of Arabidopsis"
+author: "Wu et al."
+year: 2026
+projects: my-project
+keywords: "Arabidopsis, experimental evolution, climate adaptation, extinction"
+---
+
+[Full article](https://pmc.ncbi.nlm.nih.gov/articles/PMC13477579/)
+
+## Research Objective
+
+-   Investigate how rapidly *Arabidopsis thaliana* can evolutionarily adapt to contrasting climatic conditions.
+
+-   Identify genomic variants associated with environmental adaptation.
+
+-   Determine whether populations exposed to similar environments undergo predictable evolutionary changes.
+
+-   Investigate the relationship between evolutionary adaptation, population survival, and extinction.
+
+## Methods
+
+-   Conducted a five-year experimental evolution across 30 outdoor experimental sites in Europe, the Mediterranean, the Levant, and the United States.
+
+-   Established 12 replicate populations per site using an equal mixture of 231 genetically distinct *A. thaliana* accessions.
+
+-   Performed pooled whole-genome sequencing using tissue from approximately 70,000 surviving plants during the first three years.
+
+-   Tracked changes in allele frequencies across successive generations.
+
+-   Used genetic differentiation (F~ST~), PCA, and genome-environment association analyses to characterize evolutionary changes.
+
+-   Monitored population sizes and extinction events.
+
+## Major Findings
+
+-   Rapid evolutionary adaptation occurred through selection on standing genetic variation (genetic variants already present in the original population).
+
+-   Populations exposed to similar climates experienced parallel changes in allele frequencies, whereas populations exposed to different climates exhibited divergent evolutionary patterns.
+
+-   Changes in allele frequencies exceeded expectations under neutral genetic drift (random generation-to-generation changes in allele frequency), supporting the role of natural selection.
+
+-   Adaptation involved multiple genomic regions rather than a single gene.
+
+-   Candidate genes were associated with temperature stress responses, flowering, germination, and seed dormancy.
+
+-   Eight of the 30 experimental sites exhibited evidence of population recovery by the third generation.
+
+-   In the warmest environments, more predictable early evolutionary changes were associated with population persistence, whereas less predictable changes were associated with extinction.
+
+## Strengths
+
+-   Used highly replicated experimental populations across a wide range of environmental conditions.
+
+-   Established populations with the same starting genetic composition, allowing subsequent genomic differences to be tracked.
+
+-   Examined evolutionary changes across multiple generations rather than comparing only existing populations.
+
+-   Combined genomic analyses with population-level measurements.
+
+-   Conducted experiments under ecologically realistic outdoor conditions.
+
+-   Compared observed genetic changes against expectations under neutral evolution.
+
+## Limitations
+
+-   Outdoor environmental conditions differed in multiple ways, making it difficult to isolate individual environmental stressors.
+
+-   Focused primarily on selection acting on existing genetic variation rather than newly arising mutations.
+
+-   Pooled sequencing limited the ability to resolve individual genotypes directly.
+
+-   Associations between candidate genes and environmental conditions do not necessarily establish causation.
+
+-   Did not directly investigate transcriptomic or epigenetic mechanisms underlying adaptation.
+
+## Relevance to My Research
+
+-   Demonstrates that rapid evolutionary adaptation to environmental stress can occur over relatively short timescales.
+
+-   Demonstrates that adaptation can result from changes in the frequencies of existing genetic variants rather than requiring new mutations.
+
+-   Highlights that environmental stress may exceed an organism's adaptive capacity, ultimately resulting in population extinction.

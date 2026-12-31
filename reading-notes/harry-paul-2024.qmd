@@ -1,0 +1,65 @@
+---
+title: "The Evolution of Gene Expression Plasticity During Adaptation to Salt in Chlamydomonas reinhardtii"
+author: "Harry-Paul et al."
+year: 2024
+projects: my-project
+keywords: "Chlamydomonas, salinity, transcriptional plasticity, RNA-seq"
+---
+
+[Full article](https://pmc.ncbi.nlm.nih.gov/articles/PMC11534027/)
+
+## Research Objective
+
+-   Investigate how transcriptional plasticity contributes to evolutionary adaptation to salinity.
+
+-   Determine whether short-term gene expression responses are maintained or modified during long-term adaptation.
+
+-   Examine the relative importance of genetic assimilation and genetic compensation.
+
+## Methods
+
+-   Analyzed algal populations from a previous 500-generation selection experiment that reached 36 g/L NaCl.
+
+-   Compared two independently derived salt-adapted lines with ancestral strains.
+
+-   Examined transcriptional responses under different salinity conditions using RNA-seq and DESeq2.
+
+-   Conducted gene co-expression network and genomic ancestry analyses.
+
+## Major Findings
+
+-   Salt-adapted lines exhibited fewer transcriptional changes following moderate salt exposure than ancestral populations.
+
+-   Many initial stress-responsive genes no longer responded to salinity following evolutionary adaptation.
+
+-   Genetic compensation was more common than genetic assimilation among genes whose ancestral plasticity was lost.
+
+    -   Genetic assimilation = the initially stress-induced expression state becomes relatively fixed
+
+    -   Genetic compensation = expression returns toward its original, unstressed level despite continued environmental stress
+
+-   Adapted populations showed enrichment of processes associated with energy generation and salt resistance.
+
+-   Ancestral populations showed greater enrichment of DNA repair processes.
+
+## Strengths
+
+-   Directly compares immediate transcriptional plasticity with longer-term evolutionary changes.
+
+-   Uses replicated evolutionary lineages.
+
+-   Integrates gene expression and genomic information.
+
+## Limitations
+
+-   Only two successfully adapted lines were selected for transcriptomic analysis.
+
+-   Crossbreeding introduced additional genetic variation during the original selection experiment.
+
+-   Does not experimentally establish the adaptive function of every identified expression change.
+
+## Relevance to My Research
+
+-   Suggests that the transcriptional responses of *C. uncinata* during initial NaCl exposure may differ from those observed after prolonged exposure.
+
+-   Supports collecting samples at multiple stages of salinity adaptation.

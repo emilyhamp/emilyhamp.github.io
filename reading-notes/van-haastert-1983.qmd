@@ -1,0 +1,87 @@
+---
+title: "Excitation, Adaptation, and Deadaptation of the cAMP-Mediated cGMP Response in Dictyostelium discoideum"
+author: "Van Haastert and Van der Heijden"
+year: 1983
+projects: my-project
+keywords: "Dictyostelium, cAMP, cGMP, signaling, acclimation"
+---
+
+[Full article](https://pmc.ncbi.nlm.nih.gov/articles/PMC2112281/)
+
+## Research Objective
+
+-   Investigate how *Dictyostelium discoideum*, a cellular slime mold, responds and adapts to extracellular chemical signals.
+
+-   Determine how cells regain responsiveness after the stimulus is removed.
+
+-   Characterize the timing and relationship between excitation, adaptation, and deadaptation.
+
+## Methods
+
+-   Cultured D. discoideum cells and stimulated them with varying concentrations of cAMP (chemoattractant).
+
+-   Measured intracellular cGMP levels using a radioimmunoassay.
+
+-   Used cAMPS, a slowly degraded analogue of cAMP, to determine whether adaptation occurred even when the stimulus remained present.
+
+-   Excitation = cAMP stimulates the cell, causing cGMP levels to increase.
+
+-   Adaptation = cGMP levels return to baseline even if the external stimulus remains.
+
+-   Deadaptation = After the external stimulus is removed, the cell gradually regains its ability to respond to another stimulus.
+
+-   Exposed cells to repeated stimuli of different concentrations and at different time intervals.
+
+-   Used phosphodiesterase, an enzyme that degrades cAMP, to experimentally manipulate the duration of stimulation.
+
+-   Used mathematical models to investigate receptor occupancy and the kinetics of cellular responses.
+
+## Major Findings
+
+-   cGMP levels rapidly increased after adding cAMP → demonstrates excitation (the cell responds to an external stimulus).
+
+-   cGMP levels peaked at 10 seconds and returned to baseline at approximately 30 seconds → the cellular response is temporary.
+
+-   cGMP levels returned to baseline even when cAMPS remained present → adaptation (the cell reduces its responsiveness despite continued stimulation).
+
+-   A second, identical cAMP stimulus did not trigger another cGMP increase after 30 seconds → the cell is still adapted to the original stimulus.
+
+-   A second, stronger cAMP stimulus triggered another cGMP increase → adaptation depends on the concentration of the original stimulus; the cell can still detect an increase.
+
+-   Increasing the time between stimuli resulted in a greater second cGMP response → the cell gradually regains its responsiveness after removal of the stimulus (deadaptation)
+
+-   The authors proposed that cAMP simultaneously activates two opposing processes: excitation and adaptation. When adaptation catches up with excitation, the increase in cGMP stops. After the stimulus is removed, deadaptation eventually restores responsiveness.
+
+## Strengths
+
+-   Used controlled experimental conditions to investigate cellular adaptation.
+
+-   Manipulated both the concentration and duration of the stimulus to examine different aspects of the cellular response.
+
+-   Distinguished cellular adaptation from the disappearance of the external stimulus by using a slowly degraded cAMP analogue.
+
+-   Quantified how quickly cells adapted and recovered their responsiveness.
+
+## Limitations
+
+-   Focused on biochemical signaling rather than directly measuring chemotactic behavior.
+
+-   Did not identify the precise molecular mechanisms responsible for adaptation.
+
+-   Examined short-term physiological responses rather than long-term evolutionary adaptation.
+
+-   Did not investigate genome changes or gene expression differences.
+
+## Relevance to My Research
+
+-   Demonstrates that unicellular eukaryotes can rapidly adjust their physiological responses to external stimuli.
+
+-   Provides a conceptual framework for investigating how *Chilodonella uncinata* responds to increasing salinity conditions.
+
+-   Suggests the importance of considering stimulus concentration, exposure duration, and recovery periods when studying cellular responses.
+
+-   Highlights the importance of distinguishing reversible physiological acclimation from longer-term genetic adaptation.
+
+    -   Increased tolerance could result from changes in cellular signaling or metabolism, changes in gene expression, epigenetic modifications, or changes in genomic sequence or chromosome copy number.
+
+-   Experimental approach relevant to studying responses to changing environmental conditions.

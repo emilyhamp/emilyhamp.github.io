@@ -1,0 +1,107 @@
+---
+title: "Mitochondrial Remodeling and Metabolic Reprogramming Drive Long-Term Salinity Adaptation in Tetrahymena thermophila"
+author: "Yuan et al."
+year: 2026
+projects: my-project
+keywords: "Tetrahymena, salinity, experimental evolution, RNA-seq, DNA damage"
+---
+
+[Full article](https://pmc.ncbi.nlm.nih.gov/articles/PMC12911363/?utm_source)
+
+## Research Objective
+
+-   Investigate the cellular and molecular mechanisms underlying long-term salinity adaptation in freshwater ciliates.
+
+-   Characterize phenotypic, transcriptomic, proteomic, and metabolic differences between ancestral and salt-adapted populations.
+
+-   Determine the biological trade-offs associated with acquiring increased salinity tolerance.
+
+## Methods
+
+-   Conducted a three-year experimental evolution study spanning approximately 6,750 generations under progressively increasing NaCl concentrations.
+
+-   Established 3 salt-tolerant lineages:
+
+    -   WT = control
+
+    -   ST-4 = 4 g/L
+
+    -   ST-8 =8 g/L
+
+    -   ST-12 = 12 g/L
+
+-   Assessed cell proliferation, morphology, survival, and membrane integrity.
+
+-   Performed Illumina RNA-seq on WT, ST-8, and ST-12 populations.
+
+-   Used DESeq2 to identify differentially expressed genes and KEGG enrichment analysis to identify affected biological pathways.
+
+-   Validated the expression of nine selected genes using qRT-PCR.
+
+-   Conducted proteomic analyses and examined mitochondrial structure and function.
+
+-   Used comet assays to quantify DNA damage.
+
+## Major Findings
+
+-   Phenotypic changes:
+
+    -   Acute salt exposure inhibited proliferation and reduced cell size.
+
+    -   Salt-adapted populations exhibited greater salinity tolerance but slower growth, representing an evolutionary trade-off.
+
+    -   Adapted populations maintained cell dimensions comparable to ancestral cells despite increased salinity.
+
+-   Transcriptomic changes:
+
+    -   A total of 1,303 upregulated genes and 1,323 downregulated genes were shared between ST-8 and ST-12.
+
+    -   Expression changes affected ribosome production, DNA replication, lipid metabolism, and oxidative stress responses.
+
+-   Cellular and metabolic changes:
+
+    -   Salt-adapted cells accumulated lipid droplets and reorganized mitochondrial function to support energy production.
+
+    -   The authors identified metabolic changes potentially contributing to osmotic regulation.
+
+-   Genomic effects:
+
+    -   DNA damage increased with the salinity levels at which populations were maintained.
+
+    -   Expression of genes involved in DNA replication and repair changed significantly.
+
+    -   The authors hypothesized that cells may prioritize survival under salt stress at the expense of accurate DNA replication, potentially facilitating the accumulation of mutations.
+
+## Strengths
+
+-   Uses controlled experimental evolution rather than exclusively comparing naturally occurring populations.
+
+-   Investigates chronic environmental stress rather than only immediate physiological responses.
+
+-   Integrates phenotypic, transcriptomic, proteomic, and metabolic data.
+
+-   Includes multiple salinity concentrations.
+
+-   Validates RNA-seq results using an independent method (qRT-PCR).
+
+-   Identifies potential costs associated with increased environmental tolerance.
+
+## Limitations
+
+-   The 3-year experimental duration makes it difficult to determine how rapidly individual molecular changes first emerged.
+
+-   Transcriptomic analysis did not include the ST-4 lineage.
+
+-   Although DNA damage was quantified, whole-genome resequencing was not performed to identify specific mutations, copy number variations, or chromosomal rearrangements.
+
+-   Increased DNA damage does not necessarily indicate that beneficial or heritable mutations have occurred.
+
+## Relevance to My Research
+
+-   Demonstrates that freshwater ciliates can acquire increased salinity tolerance through incremental NaCl exposure.
+
+-   Highlights potential relationships between salinity tolerance, cell morphology, and growth rate.
+
+-   Suggests that prolonged salt exposure may contribute to genomic instability, supporting investigation of macronuclear genomic changes.
+
+-   Identifies candidate genes and biological pathways that could be examined through RNA-seq.

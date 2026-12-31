@@ -1,0 +1,59 @@
+---
+title: "Adaptation of Saccharomyces cerevisiae to Saline Stress Through Laboratory Evolution"
+author: "Dhar et al."
+year: 2011
+projects: my-project
+keywords: "yeast, salinity, ploidy, experimental evolution, genomics"
+---
+
+[Full article](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1420-9101.2011.02249.x)
+
+## Research Objective
+
+-   Investigate the genetic and transcriptional mechanisms underlying evolutionary adaptation to salinity.
+
+-   Compare short-term stress responses with longer-term acquired salt tolerance.
+
+## Methods
+
+-   Evolved three replicate yeast lines under 0.5 M NaCl for approximately 300 generations, with parallel unstressed controls.
+
+-   Measured growth, viability, and competitive fitness.
+
+-   Used whole-genome sequencing, microarrays, chromosome analysis, and cellular DNA quantification.
+
+## Major Findings
+
+-   All three evolved populations grew faster under saline conditions than their ancestor.
+
+-   Identified changes in baseline expression for 82 genes and stress-responsive regulation for 62 genes.
+
+-   Experimentally confirmed that a mutation in the MOT2 gene improved fitness.
+
+-   All salt-evolved populations exhibited increased DNA content per cell, consistent with increased ploidy.
+
+-   Increased cell size accompanied increased genome content.
+
+## Strengths
+
+-   Integrates genomic, transcriptional, and phenotypic measurements.
+
+-   Includes independent replicate populations and controls.
+
+-   Functionally tests a candidate adaptive mutation.
+
+## Limitations
+
+-   Relatively low initial genome sequencing coverage.
+
+-   The causal contribution of increased ploidy to salt tolerance was not established.
+
+-   Microarrays provide less comprehensive expression information than modern RNA-seq.
+
+## Relevance to My Research
+
+-   Supports investigating relationships between salinity tolerance, DNA content, cell morphology, and gene expression.
+
+-   Provides a precedent for examining whether changes in genome copy number accompany environmental adaptation.
+
+-   Demonstrates that genetic and transcriptional mechanisms can contribute simultaneously to acquired tolerance.

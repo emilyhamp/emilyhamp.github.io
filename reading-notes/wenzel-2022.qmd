@@ -1,0 +1,99 @@
+---
+title: "Single-Cell Characterization of Step-Wise Acquisition of Carboplatin Resistance in Ovarian Cancer"
+author: "Wenzel et al."
+year: 2022
+projects: my-project
+keywords: "ovarian cancer, carboplatin resistance, exome sequencing, single-cell RNA-seq"
+---
+
+[Full article](https://www.nature.com/articles/s41540-022-00230-z)
+
+## Research Objective
+
+-   Investigate the molecular mechanisms underlying acquired resistance to carboplatin, a platinum-based chemotherapy drug.
+
+-   Determine whether genetically similar cell populations undergo similar molecular changes when exposed to repeated chemotherapy treatments.
+
+-   Examine the relative contributions of genetic alterations, transcriptional changes, and cell cycle regulation to drug resistance.
+
+-   Characterize variation in adaptive responses between individuals cells and clonal populations.
+
+## Methods
+
+-   Generated 12 clonal populations from a single parental ovarian cancer cell, minimizing initial genetic variation.
+
+-   Maintained four clones without carboplatin exposure as controls.
+
+-   Exposed 8 clones to repeated carboplatin treatment cycles, allowing recovery between exposures.
+
+-   Continued treatment of four resistant clones at progressively higher carboplatin concentrations.
+
+-   Measured drug sensitivity, proliferation, colony formation, and organoid formation.
+
+-   Used exome sequencing to identify coding mutations and DNA copy number alterations.
+
+-   Conducted bulk RNA-seq and single-cell-RNA-seq, analyzing 26,772 individual cells.
+
+-   Used computational cell cycle analysis and gene set enrichment to identify biological processes associated with resistance.
+
+## Major Findings
+
+-   Phenotypic changes:
+
+    -   Step 5 (5 µM carboplatin) populations developed an average 1.7-fold increase in carboplatin resistance.
+
+    -   Step 15 populations (15 µM carboplatin) developed an average 7.8-fold increase in resistance.
+
+    -   Resistance persisted for 63 population doublings following removal of carboplatin.
+
+    -   Resistant cells generally proliferated more slowly than sensitive cells.
+
+-   Genomic changes:
+
+    -   Exome sequencing identified mutations and copy number alterations, but these changes were not consistently associated with resistance across clones.
+
+    -   Acquired resistance was therefore unlikely to be explained by a common genetic alteration alone, though genetic contributions could not be completely excluded.
+
+-   Transcriptomic changes:
+
+    -   Resistant clones exhibited substantially different gene expression profiles despite acquiring comparable levels of drug resistance.
+
+    -   Early resistance was associated with increased cellular quiescence (a nondividing state) and reduced activity of proliferation-related pathways.
+
+    -   Some populations resumed proliferation during later stages of resistance acquisition.
+
+    -   Interferon and Wnt signaling were associated with resistance in different clones.
+
+## Strengths
+
+-   Uses clonal populations to measure initial genetic variation.
+
+-   Combines phenotypic, genomic, and transcriptomic analyses.
+
+-   Uses gradual increases in environmental stress to investigate acquired resistance.
+
+-   Examines multiple independently treated populations.
+
+-   Uses single-cell RNA-seq to identify cellular variation that bulk RNA-seq might obscure.
+
+-   Tests whether acquired resistance persists after removal of the environmental stressor.
+
+## Limitations
+
+-   Exome sequencing primarily examines protein-coding regions rather than the entire genome.
+
+-   Limited statistical power to identify genetic changes associated with resistance.
+
+-   Does not directly characterize epigenetic modifications underlying the transcriptional changes.
+
+-   Limited sampling time points prevent precise determination of when individual molecular changes emerged.
+
+-   Cannot definitively rule out genetic mechanisms contributing to resistance.
+
+## Relevance to My Research
+
+-   Demonstrates that populations with similar genetic backgrounds can develop comparable tolerance through different molecular responses.
+
+-   Highlights potential trade-offs between environmental tolerance and proliferation.
+
+-   Demonstrates the importance of investigating genomic changes independently of transcriptional changes.

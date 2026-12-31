@@ -1,0 +1,89 @@
+---
+title: "Genome Analyses of the New Model Protist Euplotes vannus Focusing on Genome Rearrangement and Resistance to Environmental Stressors"
+author: "Chen et al."
+year: 2019
+projects: my-project
+keywords: "Euplotes, salinity, genome rearrangement, RNA-seq"
+---
+
+[Full article](https://pmc.ncbi.nlm.nih.gov/articles/PMC6764898/?utm_source)
+
+## Research Objective
+
+-   Characterize the macronuclear (MAC) and micronuclear (MIC) genomes of *E. vannus*.
+
+-   Investigate the mechanisms of genome rearrangement during macronuclear development.
+
+-   Identify transcriptional changes that may explain the organism's ability to tolerate extreme environmental conditions.
+
+-   Determine which genes and biological pathways respond to different environmental stressors.
+
+## Methods
+
+-   Used Illumina sequencing to assemble the MAC genome and a partial MIC genome.
+
+-   Compared MAC and MIC sequences to characterize DNA elimination, genome scrambling, and chromosome fragmentation.
+
+-   Exposed cells to several environmental stressors: control, low salinity, high salinity, low temperature, high temperature, nutrient deprivation, chemical stress, and alkaline conditions.
+
+-   Exposed cells to temperature and salinity treatments for six hours before harvesting, with two biological replicates per treatment.
+
+-   Used RNA-seq to examine changes in gene expression.
+
+-   Conducted PCA, weighted gene co-expression network analysis (WGCNA), and gene ontology (GO) enrichment analysis to identify stress-responsive genes and pathways.
+
+## Major Findings
+
+-   Genomic findings:
+
+    -   The MAC genome contained over 25,000 complete nanochromosomes.
+
+    -   Approximately 97.3% of identified genome rearrangement events were nonscrambled.
+
+    -   Most IES boundaries contained a conserved two-base-pair TA pointer.
+
+    -   Chromosome fragmentation produced overlapping sequences on adjacent MAC chromosomes.
+
+-   Transcriptomic findings:
+
+    -   Salinity, temperature, and ammonia exposure produced distinct gene expression responses.
+
+    -   Salinity stress increased the expression of genes involved in RNA processing, protein synthesis, and chromatin organization.
+
+    -   Low salinity additionally stimulated pathways associated with glutamine metabolism.
+
+    -   HSP70 (heat shock protein 70) expression increased substantially under salinity and chemical stress, but not under heat stress.
+
+    -   The authors proposed that evolutionary changes in HSP70 regulatory sequences may explain its unusual temperature responsiveness.
+
+## Strengths
+
+-   Combines genomic and transcriptomic approaches.
+
+-   Directly measures molecular responses rather than relying exclusively on phenotypic observations.
+
+-   Examines multiple environmental stressors, allowing comparisons of stress-specific responses.
+
+-   Identifies candidate genes and pathways that may contribute to stress tolerance.
+
+## Limitations
+
+-   Six-hour salinity and temperature treatments primarily capture short-term physiological responses rather than long-term evolutionary adaptation.
+
+-   Only two biological replicates per treatment.
+
+-   The MIC genome assembly was incomplete.
+
+-   Does not establish whether transcriptional changes persist after the stressor is removed or are inherited across generations.
+
+-   Does not directly demonstrate that the identified genes cause increased stress tolerance.
+
+-   Although the study includes genomic sequencing, it does not measure stress-induced changes in DNA sequence, chromosome structure, or gene copy number over successive generations.
+
+## Relevance to My Research
+
+-   Provides evidence that ciliates can rapidly alter gene expression in response to changes in environmental salinity.
+
+-   Identifies candidate stress-response genes, particularly HSP70, that could be investigated in *C. uncinata*.
+
+-   Provides a methodological framework for combining macronuclear genome sequencing with RNA-seq.

@@ -1,0 +1,85 @@
+---
+title: "Phenotypic Responses to Temperature in the Ciliate Tetrahymena thermophila"
+author: "Weber de Melo et al."
+year: 2020
+projects: my-project
+keywords: "Tetrahymena, temperature, experimental evolution, phenotypic plasticity"
+---
+
+[Full article](https://onlinelibrary.wiley.com/doi/10.1002/ece3.6486)
+
+## Research Objective
+
+-   Investigate how *Tetrahymena thermophila* responds to prolonged exposure to elevated temperatures.
+
+-   Characterize changes in population dynamics and cellular morphology across generations.
+
+-   Determine whether phenotypic changes persist or reverse following a return to the original environmental conditions.
+
+-   Investigate the relative contributions of phenotypic plasticity and evolutionary adaptation to thermal tolerance.
+
+## Methods
+
+-   Established four replicate populations of T. thermophila from the stock culture.
+
+-   Initially cultured populations at 20ºC before transferring them to 38ºC.
+
+-   Conducted five consecutive batch cultures over 41 days, with continuous high-temperature lineages experiencing at least 35 generations at 38ºC.
+
+-   Returned a subset of populations to 20ºC to investigate the reversibility of phenotypic changes.
+
+-   Used stereomicroscopy, video recordings, and the R package BEMOVI to measure population density and cellular morphology.
+
+-   Examined population growth rates, lag phase duration, maximum population density, cell size, and cell shape.
+
+## Major Findings
+
+-   Initial exposure to elevated temperatures resulted in a substantially longer lag phase (the period before exponential population growth).
+
+-   After approximately 26 generations, lag phase duration returned to levels comparable to the control condition.
+
+-   Maximum growth rates increased slightly throughout prolonged exposure to elevated temperatures.
+
+-   Maximum population density remained lower at 38ºC but recovered upon returning to 20ºC.
+
+-   Cells became approximately 30% smaller and increasingly rounded during prolonged heat exposure.
+
+-   Most phenotypic changes were reversed after returning populations to their original temperature, highlighting the importance of phenotypic plasticity.
+
+-   Cell size did not completely recover, remaining approximately 11% smaller than the original cells, suggesting a potentially persistent consequence of thermal exposure.
+
+## Strengths
+
+-   Used a controlled, replicated experimental evolution study in a model ciliate.
+
+-   Monitored phenotypic changes across multiple generations.
+
+-   Examined both population-level and individual cellular responses.
+
+-   Measured more than 94,000 cells throughout the experiment.
+
+-   Included a return-to-control treatment to distinguish reversible phenotypic responses from potentially persistent changes.
+
+## Limitations
+
+-   Did not directly investigate the genomic, transcriptomic, or epigenetic changes underlying the observed responses.
+
+-   Persistent phenotypic changes do not necessarily demonstrate heritable genetic adaptation.
+
+-   Used only one strain of *T. thermophila*, limiting generalizability.
+
+-   Did not maintain a separate, continuous 20ºC control population throughout the entire experiment.
+
+-   Investigated an abrupt temperature change rather than gradual increases in environmental stress.
+
+## Relevance to My Research
+
+-   Demonstrates how cell morphology, population growth, and lag phase duration can change under prolonged environmental stress.
+
+-   Provides a methodological framework for monitoring phenotypic responses in *Chilodonella uncinata* under increasing salinity concentrations.
+
+-   Highlights the importance of distinguishing physiological acclimation from heritable evolutionary adaptation.
+
+-   Suggests that returning salt-treated populations to their original freshwater conditions could help determine whether phenotypic changes are reversible.
+
+-   Identifies a knowledge gap concerning the genomic and molecular mechanisms underlying environmental tolerance, which my proposed genomic and transcriptomic analyses could help address.

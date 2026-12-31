@@ -1,0 +1,75 @@
+---
+title: "Whole-Genome Sequencing of Native Sheep Provides Insights into Rapid Adaptations to Extreme Environments"
+author: "Yang et al."
+year: 2016
+projects: my-project
+keywords: "sheep, genomics, high-altitude adaptation, natural selection"
+---
+
+[Full article](https://pmc.ncbi.nlm.nih.gov/articles/PMC5026255/)
+
+## Research Objective
+
+-   Investigate the genomic basis of adaptation to extreme environments following sheep domestication.
+
+-   Identify genes and biological pathways associated with high-altitude and arid environments.
+
+## Methods
+
+-   Whole-genome sequencing of 77 sheep representing 21 native Chinese breeds.
+
+-   Compared sheep from contrasting environmental conditions.
+
+    -   High vs. low altitude.
+
+    -   Desert vs. humid environments.
+
+-   Used PCA, phylogenetic analysis, and population structure analysis to characterize genetic relationships.
+
+-   Used genome-wide selection analyses, including F~ST,~ nucleotide diversity, XP-EHH, and LFMM, to identify candidate genes associated with environmental adaptation.
+
+    -   F~ST~ = Fixation Index = Genetic differentiation between populations → Are Tibetan and control sheep genetically different at a particular genome region?
+
+    -   XP-EHH = Cross-Population Extended Haplotype Homozygosity = Differences in the persistence of shared haplotypes between populations, which can indicate recent positive selection. → Is there evidence that a genetic variant and its surrounding DNA have recently become more common due to selection in one population?
+
+    -   LFMM = Latent Factor Mixed Model = Associates between genetic variants and environmental variables while accounting for underlying population structure. → Are particular genetic variants associated with environmental conditions, such as altitude or precipitation?
+
+## Major Findings
+
+-   Chinese sheep were divided into three major genetic groups associated with geographic origin.
+
+-   Evidence of historical gene flow was found between populations.
+
+-   High genetic differentiation and reduced nucleotide diversity in certain genomic regions suggested positive selection.
+
+-   Identified 112 candidate genes associated with plateau adaptation and 75 associated with desert adaptation across all four selection analysis methods.
+
+-   Candidate genes and pathways were associated with hypoxia responses, water reabsorption, energy metabolism, and body size.
+
+-   SOCS2 exhibited strong signatures of selection in Tibetan sheep.
+
+## Strengths
+
+-   Examined multiple populations inhabiting contrasting environments.
+
+-   Used whole-genome sequencing rather than focusing on a predetermined set of genes.
+
+-   Used multiple complementary analytical methods to strengthen evidence for selection.
+
+## Limitations
+
+-   Observational study rather than a controlled experimental evolution study.
+
+-   Genomic differences may be influenced by demographic history as well as environmental selection.
+
+-   Candidate gene functions were not directly experimentally validated as mechanisms of environmental tolerance.
+
+## Relevance to My Research
+
+-   Demonstrates how comparative genomics can identify genetic changes potentially associated with environmental adaptation.
+
+-   Provides a framework for connecting genomic variation to environmentally relevant biological functions.
+
+-   Relevant to investigating whether increased salinity tolerance in *Chilodonella uncinata* is associated with genomic changes.
+
+-   Examines adaptation over thousands of years, whereas my research investigates responses to environmental stress over much shorter, experimentally controlled time scales.
